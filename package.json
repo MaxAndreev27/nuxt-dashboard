@@ -13,20 +13,20 @@
     "gen-api": "openapi-ts"
   },
   "dependencies": {
-    "@iconify-json/lucide": "^1.2.154",
-    "@iconify-json/simple-icons": "^1.2.102",
-    "@nuxt/ui": "^4.12.0",
+    "@iconify-json/lucide": "^1.2.166",
+    "@iconify-json/simple-icons": "^1.2.107",
+    "@nuxt/ui": "^4.13.2",
     "@pinia/nuxt": "^1.0.3",
-    "nuxt": "^4.6.4",
+    "nuxt": "^4.7.1",
     "pinia": "^4.1.0",
     "tailwindcss": "^4.3.5"
   },
   "devDependencies": {
     "@hey-api/openapi-ts": "^0.99.0",
     "@nuxt/eslint": "^1.17.0",
-    "eslint": "^10.14.0",
+    "eslint": "^10.17.0",
     "typescript": "^6.0.3",
-    "vue-tsc": "^3.3.14"
+    "vue-tsc": "^3.4.1"
   },
-  "packageManager": "pnpm@12.18.0"
+  "packageManager": "pnpm@12.29.0"
 }
